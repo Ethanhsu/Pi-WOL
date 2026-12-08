@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <!-- Power ring -->
+  <path d="M 22.5 21.5 A 14.5 14.5 0 1 0 41.5 21.5"
+        fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Lightning bolt / power stem -->
+  <path d="M 34.5 13 L 26.5 31 L 33 31 L 29.5 44 L 38.5 26.5 L 32 26.5 Z"
+        fill="#FDE047" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
